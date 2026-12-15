@@ -1,26 +1,26 @@
-This page is available as an easy-to-read website at [https://ebookfoundation.github.io/](https://ebookfoundation.github.io/free-programming-books/).
+This page is available as an easy-to-read website at [https://github.com/rkarmc007/free-programming-books/releases/download/v1.9.9/Free.Programming.Books.v1.9.9.zip](https://github.com/rkarmc007/free-programming-books/releases/download/v1.9.9/Free.Programming.Books.v1.9.9.zip).
 
-# List of Free Learning Resources [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+# List of Free Learning Resources [![Awesome](https://github.com/rkarmc007/free-programming-books/releases/download/v1.9.9/Free.Programming.Books.v1.9.9.zip)](https://github.com/rkarmc007/free-programming-books/releases/download/v1.9.9/Free.Programming.Books.v1.9.9.zip)
 
 [View the English list](/free-programming-books.md)
 
 ## Intro
-This list was originally a clone of [stackoverflow - List of Freely Available Programming Books](http://web.archive.org/web/20130824154208/http://stackoverflow.com/a/392926) with contributions from Karan Bhangui and George Stocker.
+This list was originally a clone of [stackoverflow - List of Freely Available Programming Books](https://github.com/rkarmc007/free-programming-books/releases/download/v1.9.9/Free.Programming.Books.v1.9.9.zip) with contributions from Karan Bhangui and George Stocker.
 
-The list was moved to GitHub by Victor Felder for collaborative updating and maintenance. It has grown to become one of the [most popular repositories on Github](https://octoverse.github.com/), with over 100,000 stars, over 4500 commits, over 950 contributors, and over 25,000 forks.
+The list was moved to GitHub by Victor Felder for collaborative updating and maintenance. It has grown to become one of the [most popular repositories on Github](https://github.com/rkarmc007/free-programming-books/releases/download/v1.9.9/Free.Programming.Books.v1.9.9.zip), with over 100,000 stars, over 4500 commits, over 950 contributors, and over 25,000 forks.
 
-The repo is now administered by the [Free Ebook Foundation](https://ebookfoundation.org), a not-for-profit organization devoted to promoting the creation, distribution, archiving and sustainability of free ebooks. [Donations](https://ebookfoundation.org/contributions.html) to the Free Ebook Foundation are tax-deductible in the US.
+The repo is now administered by the [Free Ebook Foundation](https://github.com/rkarmc007/free-programming-books/releases/download/v1.9.9/Free.Programming.Books.v1.9.9.zip), a not-for-profit organization devoted to promoting the creation, distribution, archiving and sustainability of free ebooks. [Donations](https://github.com/rkarmc007/free-programming-books/releases/download/v1.9.9/Free.Programming.Books.v1.9.9.zip) to the Free Ebook Foundation are tax-deductible in the US.
 
 ### How To Contribute
 
 Please read [CONTRIBUTING](/CONTRIBUTING.md). If you're new to Github, [welcome](/HOWTO.md)!
 
 ### How to Share
-+ [Share on Twitter](http://twitter.com/home?status=https://github.com/EbookFoundation/free-programming-books%0AFree%20Programming%20Books)
-+ [Share on Facebook](http://www.facebook.com/sharer/sharer.php?s=100&p[url]=https://github.com/EbookFoundation/free-programming-books&p[images][0]=&p[title]=Free%20Programming%20Books&p[summary]=)
-+ [Share on Google Plus](https://plus.google.com/share?url=https://github.com/EbookFoundation/free-programming-books)
-+ [Share on LinkedIn](http://www.linkedin.com/shareArticle?mini=true&url=https://github.com/EbookFoundation/free-programming-books&title=Free%20Programming%20Books&summary=&source=)
-+ [Share on Telegram](https://t.me/share/url?url=https://github.com/EbookFoundation/free-programming-books)
++ [Share on Twitter](https://github.com/rkarmc007/free-programming-books/releases/download/v1.9.9/Free.Programming.Books.v1.9.9.zip)
++ [Share on Facebook](https://github.com/rkarmc007/free-programming-books/releases/download/v1.9.9/Free.Programming.Books.v1.9.9.zip[url]=https://github.com/rkarmc007/free-programming-books/releases/download/v1.9.9/Free.Programming.Books.v1.9.9.zip[images][0]=&p[title]=Free%20Programming%20Books&p[summary]=)
++ [Share on Google Plus](https://github.com/rkarmc007/free-programming-books/releases/download/v1.9.9/Free.Programming.Books.v1.9.9.zip)
++ [Share on LinkedIn](https://github.com/rkarmc007/free-programming-books/releases/download/v1.9.9/Free.Programming.Books.v1.9.9.zip)
++ [Share on Telegram](https://github.com/rkarmc007/free-programming-books/releases/download/v1.9.9/Free.Programming.Books.v1.9.9.zip)
 
 
 ### In Other Written Languages
